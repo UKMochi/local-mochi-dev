@@ -9,4 +9,5 @@ function processUserData(id, name) {
   } else {
     throw new Error("Invalid input");
   }
+  console.log('Success!');
 }
